@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/29okuv_-j-mys.js"
+3:I[70119,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[28977,["$2"],"Analytics"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2"],"$20"]
+22:"$Sreact.suspense"
+23:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/09d4p16crmtkr.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"page","children":["$","div",null,{"className":"wrap prose","children":[["$","div",null,{"className":"page-head","children":[["$","h1",null,{"children":"Terms of use"}],["$","p",null,{"className":"lede","children":"Plain-language version. Last updated December 2026."}]]}],["$","h2",null,{"children":"The beta"}],["$","p",null,{"children":"Stetlab is in beta. It is offered free of charge, as it is, and may change. Keep your own backups of anything important; the app’s export makes this easy."}],["$","h2",null,{"children":"Your work is yours"}],["$","p",null,{"children":"You own your drafts, data, results and everything else you put into the app. We claim no rights over it, and since it is stored on your computer, we do not have it."}],"$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}]}],null,"$L1c"]}],"p":"$@1d","v":null,"s":"$9"}}]]
+a:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/09d4p16crmtkr.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/29okuv_-j-mys.js","async":true}]],["$","html",null,{"lang":"en-GB","className":"j24gOa_variable Gb1_vG_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"site-foot","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"about","children":[["$","$L6",null,{"href":"/","className":"brand","style":{"marginBottom":12},"children":[["$","svg",null,{"width":22,"height":22,"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","rect",null,{"width":"24","height":"24","rx":"6","fill":"#141416"}],["$","rect",null,{"x":".5","y":".5","width":"23","height":"23","rx":"5.5","fill":"none","stroke":"#ffffff","strokeOpacity":".12"}],["$","g",null,{"fill":"none","stroke":"#f4f4f6","strokeWidth":"1.6","transform":"translate(4 4)","children":[["$","path",null,{"d":"M5.6 2.6H3.1v10.8h2.5"}],["$","path",null,{"d":"M10.4 2.6h2.5v10.8h-2.5"}]]}],["$","rect",null,{"x":"10.8","y":"10.8","width":"2.4","height":"2.4","fill":"#4589ff"}]]}],["$","span",null,{"children":"Stetlab"}]]}],["$","p",null,{"style":{"maxWidth":"34ch"},"children":"One place for a research project, from the question to the submission. Runs on your computer."}],["$","p",null,{"className":"small","children":["Version ","0.1.7",", beta."]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Product"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L6",null,{"href":"/download/","children":"Download"}]}],["$","li",null,{"children":["$","$L6",null,{"href":"/pricing/","children":"Pricing"}]}],["$","li",null,{"children":["$","$L6",null,{"href":"/changelog/","children":"Changelog"}]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L6",null,{"href":"/docs/","children":"Getting started"}]}],["$","li",null,{"children":["$","$L6",null,{"href":"/guides/","children":"Guides"}]}],["$","li",null,{"children":["$","$L6",null,{"href":"/#faq","children":"Questions"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/oasolomon/research-workspace-releases/releases","children":"All releases"}]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Legal"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L6",null,{"href":"/privacy/","children":"Privacy"}]}],["$","li",null,{"children":["$","$L6",null,{"href":"/terms/","children":"Terms"}]}]]}]]}]]}]}],["$","$L7",null,{}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#050607"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms of use | Stetlab"}],["$","meta","1",{"name":"description","content":"Terms for using Stetlab."}],["$","link","2",{"rel":"canonical","href":"https://stetlab.app/terms/"}],["$","link","3",{"rel":"icon","href":"/icon.svg"}],["$","$L23","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$9"}},"a":"$@25","u":"$@26","b":"w8wW1RPDTU26HmYEYt0Eq"}
+27:I[97367,["$2"],"OutletBoundary"]
+e:["$","h2",null,{"children":"AI providers and linked services"}]
+f:["$","p",null,{"children":"When you connect an AI provider or another service, your use of it is governed by that provider’s own terms, and any costs it charges are between you and them. You are responsible for following your institution’s and publishers’ rules on AI use in research and writing."}]
+10:["$","h2",null,{"children":"Checking the output"}]
+11:["$","p",null,{"children":"The app links numbers to runs and cites its sources so you can check its work. It can still be wrong. You remain responsible for what you submit, publish or present."}]
+12:["$","h2",null,{"children":"Acceptable use"}]
+13:["$","p",null,{"children":"Do not use the app to break the law, to infringe others’ rights, or to attack the services it connects to."}]
+14:["$","h2",null,{"children":"Plans"}]
+15:["$","p",null,{"children":"The Free plan is free with no time limit. Pro is free during the beta. If Pro becomes paid, we will give at least 30 days’ notice, and you will only be charged if you choose to upgrade."}]
+16:["$","h2",null,{"children":"Liability"}]
+17:["$","p",null,{"children":"To the extent the law allows, we are not liable for lost data, missed deadlines or other indirect losses from using the app."}]
+18:["$","h2",null,{"children":"Changes"}]
+19:["$","p",null,{"children":"We will post changes to these terms on this page and note them in the changelog."}]
+1a:["$","h2",null,{"children":"Contact"}]
+1b:["$","p",null,{"children":["Questions about these terms: ",["$","a",null,{"href":"mailto:stetlab.app@gmail.com","children":"stetlab.app@gmail.com"}],"."]}]
+1c:["$","$L27",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+9:300
+28:null
+26:true
+9:C
+25:0
+b:"$undefined"
+8:"$undefined"
+24:"$undefined"
+1d:"$undefined"

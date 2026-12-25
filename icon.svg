@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Stetlab app mark: a citation bracket around a point (every claim, grounded).
+       Plate on the macOS 824px grid; the same drawing, full bleed, is icon-full.svg. -->
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232327"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+    </linearGradient>
+    <filter id="drop" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#plate)"/><rect x="2" y="2" width="1020" height="1020" rx="222" fill="none" stroke="url(#edge)" stroke-width="4"/>
+  <g transform="translate(512 512) scale(36) translate(-8 -8)" fill="none" stroke="#f4f4f6" stroke-width="1.25" stroke-linejoin="miter">
+    <path d="M5.6 2.6H3.1v10.8h2.5"/>
+    <path d="M10.4 2.6h2.5v10.8h-2.5"/>
+  </g>
+  <rect x="469" y="469" width="86" height="86" fill="#4589ff"/>
+</svg>

@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /s/
+
+Sitemap: https://stetlab.app/sitemap.xml
